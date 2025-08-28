@@ -1,0 +1,68 @@
+[2025-08-24 19:46:29,049 - INFO-] - Welcome to the online codegnan Banking
+[2025-08-24 19:46:37,439 - INFO-] - User credentials are 12345 and 6789
+[2025-08-24 19:46:37,439 - DEBUG-] - User in login page
+[2025-08-24 19:46:37,439 - INFO-] - User successfully logined
+[2025-08-24 19:46:37,440 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 19:46:51,820 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 19:58:21,860 - INFO-] - Welcome to the online codegnan Banking
+[2025-08-24 19:58:32,065 - INFO-] - User credentials are 12345 and 6789
+[2025-08-24 19:58:32,065 - DEBUG-] - User in login page
+[2025-08-24 19:58:32,065 - INFO-] - User successfully logined
+[2025-08-24 19:58:32,067 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 19:58:34,102 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 20:01:26,401 - INFO-] - Welcome to the online codegnan Banking
+[2025-08-24 20:02:05,455 - INFO-] - Welcome to the online codegnan Banking
+[2025-08-24 20:02:13,530 - INFO-] - User credentials are 12345 and 6789
+[2025-08-24 20:02:13,530 - DEBUG-] - User in login page
+[2025-08-24 20:02:13,530 - INFO-] - User successfully logined
+[2025-08-24 20:02:13,531 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:02:16,038 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 20:02:16,038 - INFO-] - user in balance page
+[2025-08-24 20:02:16,039 - INFO-] - 12345 user current balance is 10000
+[2025-08-24 20:02:16,039 - DEBUG-] - User in login page
+[2025-08-24 20:02:16,039 - INFO-] - User successfully logined
+[2025-08-24 20:02:16,040 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:02:19,309 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 20:02:19,309 - INFO-] - user in balance page
+[2025-08-24 20:02:19,309 - INFO-] - 12345 user current balance is 10000
+[2025-08-24 20:02:19,309 - DEBUG-] - User in login page
+[2025-08-24 20:02:19,309 - INFO-] - User successfully logined
+[2025-08-24 20:02:19,310 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:03:26,677 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 20:03:26,678 - INFO-] - user in balance page
+[2025-08-24 20:03:26,678 - INFO-] - 12345 user current balance is 10000
+[2025-08-24 20:03:26,678 - DEBUG-] - User in login page
+[2025-08-24 20:03:26,678 - INFO-] - User successfully logined
+[2025-08-24 20:03:26,680 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:06:34,840 - INFO-] - Welcome to the online codegnan Banking
+[2025-08-24 20:06:41,525 - INFO-] - User credentials are 12345 and 6789
+[2025-08-24 20:06:41,525 - DEBUG-] - User in login page
+[2025-08-24 20:06:41,525 - INFO-] - User successfully logined
+[2025-08-24 20:06:41,527 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:06:43,864 - INFO-] - Selected operation is-1. Balance
+
+[2025-08-24 20:06:43,864 - INFO-] - user in balance page
+[2025-08-24 20:06:43,864 - INFO-] - 12345 user current balance is 10000
+[2025-08-24 20:06:43,864 - DEBUG-] - User in login page
+[2025-08-24 20:06:43,864 - INFO-] - User successfully logined
+[2025-08-24 20:06:43,865 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:06:55,720 - INFO-] - Selected operation is-4. Transfer
+
+[2025-08-24 20:06:55,721 - DEBUG-] - user in transfer page
+[2025-08-24 20:07:05,780 - INFO-] - receiver account is 123456 and amount is 2000
+[2025-08-24 20:07:05,780 - INFO-] -  2000 transfer successfully and current balance is['Bindu', 'himabindhuvaddevolu@gmail.com', 8000] 
+[2025-08-24 20:07:05,781 - DEBUG-] - User in login page
+[2025-08-24 20:07:05,781 - INFO-] - User successfully logined
+[2025-08-24 20:07:05,782 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-24 20:07:11,769 - INFO-] - Selected operation is-3. deposit
+
+[2025-08-24 20:07:11,769 - INFO-] - user in deposit page
+[2025-08-24 20:07:16,520 - INFO-] -  1200 deposits successful and current balance is ['Bindu', 'himabindhuvaddevolu@gmail.com', 11200]
+[2025-08-24 20:07:16,520 - DEBUG-] - User in login page
+[2025-08-24 20:07:16,521 - INFO-] - User successfully logined
+[2025-08-24 20:07:16,522 - INFO-] - ('1. Balance\n', '2. withdraw\n', '3. deposit\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
